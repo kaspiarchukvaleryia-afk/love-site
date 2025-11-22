@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Артур & Валерия</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="hearts-container"></div>
+
+<!-- ЗАСТАВКА -->
+<div class="intro" id="intro">
+    <div class="intro-box">
+        <h1>Артур & Валерия</h1>
+        <p>Нажми, чтобы войти 💖</p>
+        <button id="enterBtn">Войти</button>
+    </div>
+</div>
+
+<!-- Музыка -->
+<audio id="bg-music" loop>
+    <source src="music/spasenie.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Основная часть -->
+<div class="header hidden">
+    <h1>Артур & Валерия</h1>
+    <p class="sub">Наша маленькая история любви 💖</p>
+</div>
+
+<div class="cards hidden">
+    <div class="card" data-target="artur">
+        <h2>Об Артуре</h2>
+    </div>
+
+    <div class="card" data-target="valeria">
+        <h2>О Валерии</h2>
+    </div>
+
+    <div class="card" data-target="photos">
+        <h2>Наши фото</h2>
+    </div>
+
+    <div class="card" data-target="love">
+        <h2>Признание</h2>
+    </div>
+</div>
+
+<!-- Модальные окна -->
+<div class="modal" id="artur">
+    <div class="modal-content">
+        <span class="close">×</span>
+        <h2>Об Артуре</h2>
+        <img src="photos/artur.jpg" class="photo">
+        <p class="text">
+            Омельянюк Артур Александрович<br>
+            22 года<br>
+            17.02.2003<br><br>
+            Ты — человек с огромным сердцем, нежностью и силой. 💛
+        </p>
+    </div>
+</div>
+
+<div class="modal" id="valeria">
+    <div class="modal-content">
+        <span class="close">×</span>
+        <h2>О Валерии</h2>
+        <img src="photos/valeria.jpg" class="photo">
+        <p class="text">
+            Валерия — девочка, которая любит тебя честно, глубоко и сердцем. 💕
+        </p>
+    </div>
+</div>
+
+<div class="modal" id="photos">
+    <div class="modal-content wide">
+        <span class="close">×</span>
+        <h2>Наши фото</h2>
+        <div class="gallery">
+            <img src="photos/artur.jpg">
+            <img src="photos/valeria.jpg">
+        </div>
+    </div>
+</div>
+
+<div class="modal" id="love">
+    <div class="modal-content">
+        <span class="close">×</span>
+        <h2>Признание</h2>
+        <p class="text">
+            Артур…<br><br>
+            Ты — мой человек. Моё тепло, моя нежность.  
+            Ты — тот, кто делает меня счастливой. ❤️<br><br>
+            Скриптонит — это любовь.  
+            Но ты — больше.  
+            Ты — моё всё.
+        </p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
